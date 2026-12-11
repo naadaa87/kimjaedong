@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>임대수익이 자산가치를 만드는 계산 | 수익환원법과 Cap Rate</title>
+<meta name="description" content="상업용 부동산의 값은 어떻게 매겨지는가. 수익환원법과 자본환원율(Cap Rate)을 따라가며 임대수익이 자산가치로 바뀌는 과정을 설명합니다.">
+<meta name="keywords" content="Cap Rate, 자본환원율, 수익환원법, NOI, 임대순수익, 상업용 부동산 가치평가, 감정평가, 임대수익, 자산 유동화, 리파이낸싱">
+<meta name="author" content="김재동">
+<meta name="naver-site-verification" content="5c83f0580ba2dbf93f9a06dd07752e1a1329735f" />
+<meta name="naver-site-verification" content="e4e9728e44005eb7ffdd98626daec364b08c9742" />
+<link rel="canonical" href="https://kimjaedong.com/insight-caprate.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="김재동 | HMK홀딩스그룹 회장">
+<meta property="og:title" content="임대수익이 자산가치를 만드는 계산 | 수익환원법과 Cap Rate">
+<meta property="og:description" content="상업용 부동산의 값은 어떻게 매겨지는가. 수익환원법과 자본환원율(Cap Rate)을 따라가며 임대수익이 자산가치로 바뀌는 과정을 설명합니다.">
+<meta property="og:url" content="https://kimjaedong.com/insight-caprate.html">
+<meta property="og:image" content="https://kimjaedong.com/assets/img/portrait@2x.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%2314203A'/><text x='16' y='23' font-size='19' font-family='serif' font-weight='700' fill='%23E76D27' text-anchor='middle'>金</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/style.css?v=20261211a">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "임대수익이 자산가치를 만드는 계산",
+  "description": "상업용 부동산의 값은 어떻게 매겨지는가. 수익환원법과 자본환원율(Cap Rate)을 따라가며 임대수익이 자산가치로 바뀌는 과정을 설명합니다.",
+  "inLanguage": "ko-KR",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "author": {"@type": "Person", "name": "김재동", "url": "https://kimjaedong.com/profile.html"},
+  "publisher": {"@type": "Organization", "name": "HMK홀딩스그룹", "url": "https://www.hmkholdings.com/"},
+  "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kimjaedong.com/insight-caprate.html"},
+  "image": "https://kimjaedong.com/assets/img/portrait@2x.jpg"
+}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://kimjaedong.com/"},{"@type":"ListItem","position":2,"name":"인사이트","item":"https://kimjaedong.com/insights.html"},{"@type":"ListItem","position":3,"name":"임대수익이 자산가치를 만드는 계산","item":"https://kimjaedong.com/insight-caprate.html"}]}</script>
+</head>
+<body>
+
+<header class="hd">
+  <div class="wrap hd__in">
+    <a class="brand" href="index.html">
+      <span class="brand__name">김재동</span>
+      <span class="brand__role">HMK Holdings Group</span>
+    </a>
+    <nav aria-label="주요 메뉴"><ul class="nav"><li class="nav__item"><button type="button" class="nav__top" aria-haspopup="true">인물</button><div class="nav__menu"><a href="profile.html">프로필</a><a href="journey.html">사업 여정</a><a href="philosophy.html">경영 철학</a></div></li><li class="nav__item"><button type="button" class="nav__top" aria-haspopup="true">성과</button><div class="nav__menu"><a href="track-record.html">트랙 레코드</a><a href="cases.html">대표 사례</a></div></li><li class="nav__item"><button type="button" class="nav__top" aria-haspopup="true">전문성</button><div class="nav__menu"><a href="expertise.html">NPL 특수물건</a><a href="methodology.html">문제를 푸는 방법</a><a href="glossary.html">용어사전</a></div></li><li class="nav__item"><button type="button" class="nav__top" aria-haspopup="true">현재</button><div class="nav__menu"><a href="hmk-group.html">HMK홀딩스그룹</a><a href="strengths.html">그룹의 강점</a><a href="valueup.html">밸류업 모델</a><a href="business-items.html">사업아이템</a><a href="vision.html">앞으로 할 일</a></div></li><li class="nav__item"><button type="button" class="nav__top" aria-haspopup="true">인사이트</button><div class="nav__menu"><a href="insights.html">칼럼</a><a href="faq.html">자주 묻는 질문</a><a href="press.html">언론 보도</a></div></li></ul></nav>
+    <a class="hd__cta" href="contact.html">연락처</a>
+    <button class="burger" data-burger type="button" aria-label="메뉴 열기" aria-expanded="false"><span></span></button>
+  </div>
+  <div class="drawer" data-drawer><div class="wrap"><div class="drawer__grp"><a href="index.html">홈</a></div><div class="drawer__grp"><div class="drawer__lbl">인물</div><a href="profile.html">프로필</a><a href="journey.html">사업 여정</a><a href="philosophy.html">경영 철학</a></div><div class="drawer__grp"><div class="drawer__lbl">성과</div><a href="track-record.html">트랙 레코드</a><a href="cases.html">대표 사례</a></div><div class="drawer__grp"><div class="drawer__lbl">전문성</div><a href="expertise.html">NPL 특수물건</a><a href="methodology.html">문제를 푸는 방법</a><a href="glossary.html">용어사전</a></div><div class="drawer__grp"><div class="drawer__lbl">현재</div><a href="hmk-group.html">HMK홀딩스그룹</a><a href="strengths.html">그룹의 강점</a><a href="valueup.html">밸류업 모델</a><a href="business-items.html">사업아이템</a><a href="vision.html">앞으로 할 일</a></div><div class="drawer__grp"><div class="drawer__lbl">인사이트</div><a href="insights.html">칼럼</a><a href="faq.html">자주 묻는 질문</a><a href="press.html">언론 보도</a></div><div class="drawer__grp"><a href="contact.html">연락처</a></div></div></div>
+</header>
+
+<main>
+
+<section class="phead">
+  <div class="wrap">
+    <div class="crumb">인사이트 <span class="mark">/</span> 가치</div>
+    <h1 class="phead__t">임대수익이 자산가치를 만드는 계산</h1>
+    <p class="phead__d">주거용 부동산은 옆집이 얼마에 팔렸는지로 값이 정해집니다. 상업용 부동산은 다릅니다. 그 공간이 얼마를 버는지가 값이 됩니다.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap rail">
+    <span class="eyebrow">01</span>
+    <div class="stack">
+      <h2 class="h-sec rv">값을 정하는 방식이 다릅니다</h2>
+      <p class="lead rv">아파트는 거래사례를 기준으로 평가합니다. 같은 단지, 같은 평형이 최근 얼마에 거래됐는지가 기준이 됩니다.
+      상업용 부동산은 그렇게 평가하기 어렵습니다. 같은 입지에 같은 면적이라도 안에서 무엇을 하느냐에 따라 벌어들이는 돈이 완전히 다르기 때문입니다.</p>
+      <p class="lead rv">그래서 상업용 부동산은 수익환원법으로 평가합니다.
+      <b>그 부동산이 한 해에 벌어들이는 순수익을 기준으로 값을 역산하는 방식</b>입니다.
+      이 한 가지를 이해하면 밸류업이 왜 가능한지가 설명됩니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--tint sec--rule">
+  <div class="wrap rail">
+    <span class="eyebrow">02</span>
+    <div>
+      <h2 class="h-sec rv">계산은 나눗셈 하나입니다</h2>
+      <div class="quote rv" style="margin-top:26px">
+        <p>자산가치 = 연간 임대순수익(NOI) &divide; 자본환원율(Cap Rate)</p>
+      </div>
+      <div class="rows rv" style="margin-top:30px">
+        <div class="rw"><div class="rw__k">NOI</div><div class="rw__v"><b>임대순수익.</b> 한 해 동안 들어온 임대수익에서 관리비, 인건비, 보험료 같은 운영비를 뺀 금액입니다. 대출이자와 감가상각은 보통 빼지 않습니다.</div></div>
+        <div class="rw"><div class="rw__k">Cap Rate</div><div class="rw__v"><b>자본환원율.</b> 자산가치 대비 임대순수익의 비율입니다. 입지와 자산 등급, 시장 금리에 따라 정해집니다. 좋은 자산일수록 낮게 적용됩니다.</div></div>
+      </div>
+      <p class="lead rv" style="margin-top:30px">예를 들어 한 해 임대순수익이 10억원이고 자본환원율 7%를 적용하면,
+      자산가치는 10억원을 0.07로 나눈 약 143억원이 됩니다.
+      같은 자산이 임대순수익 30억원을 내면 약 429억원이 됩니다.
+      건물은 그대로인데 값이 세 배가 되는 것입니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap rail">
+    <span class="eyebrow">03</span>
+    <div>
+      <h2 class="h-sec rv">두 가지가 값을 움직입니다</h2>
+      <div class="g2 rv" style="margin-top:30px">
+        <div class="card">
+          <div class="card__n">분자</div>
+          <div class="card__t">임대순수익을 올린다</div>
+          <p class="card__d">같은 면적에서 더 많은 수익이 나오게 만드는 일입니다. 공실을 채우고, 평당 임대료가 높은 업종을 넣고,
+          운영비가 적게 드는 구조로 바꿉니다. <strong>무인으로 돌아가는 업종이 유리한 이유가 여기 있습니다.</strong>
+          사람을 덜 쓰면 운영비가 줄고, 줄어든 운영비는 그대로 임대순수익이 됩니다.</p>
+        </div>
+        <div class="card">
+          <div class="card__n">분모</div>
+          <div class="card__t">자본환원율을 낮춘다</div>
+          <p class="card__d">수익이 안정적이고 예측 가능할수록 낮은 비율이 적용됩니다. 임차인 한 곳에 의존하는 자산보다
+          여러 수익원이 서로를 보완하는 자산이 유리합니다. 재이용률이 높고 월 단위 정기 결제가 쌓이는 구조라면
+          그만큼 수익의 변동성이 낮다고 평가받습니다.</p>
+        </div>
+      </div>
+      <p class="lead rv" style="margin-top:32px">공실 상가를 싸게 사는 일은 출발점일 뿐입니다.
+      값을 실제로 움직이는 것은 그 뒤에 그 공간에서 얼마를, 얼마나 안정적으로 벌어들이느냐입니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--tint sec--rule">
+  <div class="wrap rail">
+    <span class="eyebrow">04</span>
+    <div class="stack">
+      <h2 class="h-sec rv">평가가 올라가면 무엇이 달라지는가</h2>
+      <p class="lead rv">재평가된 가치는 장부상의 숫자로만 남지 않습니다. 두 가지로 쓰입니다.</p>
+      <div class="rows rv" style="margin-top:26px">
+        <div class="rw"><div class="rw__k">리파이낸싱</div><div class="rw__v">평가액이 오르면 같은 담보비율에서도 조달할 수 있는 금액이 늘어납니다. 초기에 넣은 자기자본을 회수해 다음 자산의 매입 재원으로 돌릴 수 있습니다.</div></div>
+        <div class="rw"><div class="rw__k">유동화</div><div class="rw__v">임대 현금흐름이 확인된 자산은 그 자체로 기초자산이 됩니다. 건물을 팔지 않고도 가치만큼 자금을 확보하는 길이 열립니다.</div></div>
+      </div>
+      <p class="lead rv" style="margin-top:30px">다만 전제가 있습니다. 임대수익이 자산가치로 인정받으려면
+      자산을 보유한 법인과 운영하는 법인이 나뉘어 있고, 그 사이에 정상 거래 조건의 임대차 계약이 체결돼 있어야 합니다.
+      같은 식구끼리 주고받은 임대료는 평가에서 온전히 반영되지 않습니다.
+      구조를 먼저 갖춰야 숫자가 인정된다는 뜻입니다.</p>
+      <div class="hero__acts rv" style="margin-top:26px">
+        <a class="btn btn--fill" href="valueup.html">밸류업 모델 전체 보기 <span class="ar">&rarr;</span></a>
+        <a class="btn btn--line" href="glossary.html">용어사전</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--tint sec--rule">
+  <div class="wrap rail">
+    <span class="eyebrow">Next</span>
+    <div>
+      <div class="g2 rv">
+        <a class="card" href="insight-vacancy.html"><div class="card__n">이전 글</div><div class="card__t">공실 상가는 왜 더 비어가는가</div></a>
+        <a class="card" href="glossary.html"><div class="card__n">다음 글</div><div class="card__t">용어사전</div></a>
+      </div>
+      <div class="hero__acts rv" style="margin-top:26px">
+        <a class="btn btn--line" href="insights.html">칼럼 목록 <span class="ar">&rarr;</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__grid">
+      <div>
+        <div class="ft__brand">김재동</div>
+        <p style="margin:0 0 6px">HMK홀딩스그룹 회장</p>
+        <p style="font-size:13.5px;line-height:1.8;color:#6E788D;margin:0">
+          국내 최초로 NPL특수물건을 사업화하고,<br>복잡한 권리·이해관계 분쟁으로 멈춰 선 부동산을<br>정상화해 원래의 가치로 되돌리는 일을 해왔습니다.
+        </p>
+      </div>
+      <div>
+        <div class="ft__lbl">인물</div>
+        <a href="profile.html">프로필</a>
+        <a href="journey.html">사업 여정</a>
+        <a href="philosophy.html">경영 철학</a>
+        <a href="track-record.html">트랙 레코드</a>
+        <a href="cases.html">대표 사례</a>
+      </div>
+      <div>
+        <div class="ft__lbl">전문성</div>
+        <a href="expertise.html">NPL 특수물건</a>
+        <a href="methodology.html">문제를 푸는 방법</a>
+        <a href="glossary.html">용어사전</a>
+        <a href="insights.html">칼럼</a>
+        <a href="faq.html">자주 묻는 질문</a>
+      </div>
+      <div>
+        <div class="ft__lbl">사업</div>
+        <a href="hmk-group.html">HMK홀딩스그룹</a>
+        <a href="strengths.html">그룹의 강점</a>
+        <a href="valueup.html">밸류업 모델</a>
+        <a href="business-items.html">사업아이템</a>
+        <a href="vision.html">앞으로 할 일</a>
+        <a href="press.html">언론 보도</a>
+        <a href="contact.html">연락처</a>
+      </div>
+    </div>
+    <div class="ft__bot">
+      <span>&copy; 2026 Kim Jae&#8209;dong &middot; kimjaedong.com</span>
+      <span>HMK 홀딩스그룹 회장</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js?v=20261211a"></script>
+<!-- build 20261211a -->
+</body>
+</html>

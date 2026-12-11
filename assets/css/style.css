@@ -49,7 +49,7 @@ ul{margin:0;padding:0;list-style:none}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
 
 /* ---------- Layout ---------- */
-.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 26px}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 26px;min-width:0}
 .sec{padding:var(--sp) 0}
 .sec--tint{background:var(--paper-2)}
 .sec--rule{border-top:1px solid var(--rule-2)}
@@ -57,7 +57,7 @@ ul{margin:0;padding:0;list-style:none}
 
 /* Rail = left marker column used across sections */
 .rail{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);gap:0 34px}
-@media(max-width:900px){.rail{grid-template-columns:1fr;gap:18px}}
+@media(max-width:900px){.rail{grid-template-columns:minmax(0,1fr);gap:18px}}
 
 .eyebrow{
   font-family:var(--mono);font-size:11px;font-weight:600;
