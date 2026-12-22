@@ -1,4 +1,19 @@
+# 김재동 | HMK홀딩스그룹 회장
 User-agent: *
+Allow: /
+
+# 검색엔진과 AI 검색
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Bingbot
+User-agent: Yeti
+User-agent: Daum
+User-agent: Googlebot
+User-agent: Applebot
 Allow: /
 
 Sitemap: https://kimjaedong.com/sitemap.xml

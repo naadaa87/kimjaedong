@@ -1,0 +1,42 @@
+/* 가이드·글 페이지 공용 스타일 */
+.ga{--ga-a:#E76D27;--ga-ad:#B0511A;--ga-s:#FDF1E9;--ga-i:#14203A;--ga-t:#2B3650;--ga-m:#5F6A84;--ga-l:#DEE4EB;color:var(--ga-t);background:#fff;word-break:keep-all;overflow-wrap:break-word}
+.ga *{box-sizing:border-box}
+.ga-in{max-width:808px;margin:0 auto;padding:44px 24px 88px}
+.ga .ga-crumb{font-size:14px;color:var(--ga-m);margin:0 0 26px}
+.ga .ga-crumb a{color:inherit;text-decoration:none}.ga .ga-crumb a:hover{text-decoration:underline}
+.ga-cat{display:block;font-size:14px;font-weight:700;color:var(--ga-ad);margin:0 0 10px}
+.ga h1{font-size:clamp(27px,4.2vw,40px);line-height:1.34;letter-spacing:-.025em;font-weight:800;color:var(--ga-i);margin:0 0 14px;text-wrap:balance}
+.ga .ga-meta{font-size:14px;color:var(--ga-m);margin:0 0 30px}
+.ga .ga-ans{background:var(--ga-s);border-radius:14px;padding:24px 26px;margin:0 0 34px;font-size:18px;line-height:1.75;font-weight:600;color:var(--ga-i)}
+.ga-toc{border-top:1px solid var(--ga-l);border-bottom:1px solid var(--ga-l);padding:20px 0;margin:0 0 14px}
+.ga-toc b{display:block;font-size:14px;color:var(--ga-m);margin-bottom:8px;font-weight:600}
+.ga-toc ol{margin:0;padding-left:22px;list-style:decimal}.ga-toc li{margin:5px 0;font-size:16px;line-height:1.6}
+.ga .ga-toc a{color:var(--ga-i);text-decoration:none}.ga .ga-toc a:hover{color:var(--ga-ad);text-decoration:underline}
+.ga section{padding:0;margin:0;background:none;scroll-margin-top:130px}
+.ga h2{font-size:clamp(21px,2.8vw,26px);line-height:1.42;letter-spacing:-.02em;font-weight:800;color:var(--ga-i);margin:46px 0 14px}
+.ga-body p,.ga-faq p{font-size:17px;line-height:1.85;margin:0 0 16px;color:var(--ga-t)}
+.ga-body ul{margin:0 0 18px;padding-left:20px;list-style:disc}.ga-body li{font-size:17px;line-height:1.8;margin:8px 0;color:var(--ga-t)}
+.ga-body strong{font-weight:700;color:var(--ga-i)}
+.ga-body a,.ga-src a{color:var(--ga-ad);text-decoration:underline;text-underline-offset:3px}
+.ga-body .ga-eq{border:1px solid var(--ga-l);border-radius:10px;padding:16px 20px;font-weight:700;color:var(--ga-i)}
+.ga-tbl{overflow-x:auto;margin:6px 0 20px;-webkit-overflow-scrolling:touch}
+.ga table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.6;min-width:460px}
+.ga th,.ga td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--ga-l);vertical-align:top;background:none}
+.ga thead th{color:var(--ga-i);border-bottom:2px solid var(--ga-i);font-weight:700;white-space:nowrap}
+.ga tbody th{font-weight:600;color:var(--ga-i)}.ga td{font-variant-numeric:tabular-nums;color:var(--ga-t)}
+.ga-q{border-top:1px solid var(--ga-l);padding:20px 0 6px}.ga h3{font-size:18px;line-height:1.55;font-weight:700;color:var(--ga-i);margin:0 0 8px}
+.ga-src{margin-top:34px;font-size:14.5px;color:var(--ga-m)}.ga-src b{display:block;margin-bottom:6px;color:var(--ga-i)}.ga-src ul{margin:0;padding-left:18px;list-style:disc}.ga-src li{margin:5px 0;line-height:1.6}
+.ga-cta{margin-top:46px;background:var(--ga-s);border-radius:16px;padding:26px 28px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.ga-cta b{display:block;font-size:19px;color:var(--ga-i);margin-bottom:4px}.ga-cta span{font-size:15.5px;color:var(--ga-m)}
+.ga .ga-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;background:var(--ga-ad);color:#fff;font-weight:700;font-size:16px;text-decoration:none;white-space:nowrap}
+.ga .ga-btn:hover{background:var(--ga-i)}
+.ga a:focus-visible{outline:3px solid var(--ga-a);outline-offset:3px;border-radius:4px}
+.ga-list{margin:14px 0 0;padding:0;list-style:none;border-top:1px solid var(--ga-l)}
+.ga-list li{border-bottom:1px solid var(--ga-l);margin:0}
+.ga .ga-list a{display:block;padding:22px 4px;text-decoration:none;color:inherit}
+.ga-list small{display:block;font-size:13.5px;color:var(--ga-ad);font-weight:700;margin-bottom:4px}
+.ga-list b{display:block;font-size:19px;line-height:1.5;color:var(--ga-i);font-weight:700}
+.ga-list span{display:block;font-size:15.5px;line-height:1.7;color:var(--ga-m);margin-top:5px}
+.ga .ga-list a:hover b{color:var(--ga-ad);text-decoration:underline;text-underline-offset:4px}
+.ga--home .ga-in{max-width:1040px;padding:72px 24px}.ga--home h2{margin:0 0 6px}
+@media(max-width:600px){.ga-in{padding:28px 20px 72px}.ga .ga-ans{padding:20px;font-size:17px}.ga-cta{padding:22px}.ga .ga-btn{width:100%;justify-content:center}}
