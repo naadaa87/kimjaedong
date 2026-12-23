@@ -1,6 +1,8 @@
 # 김재동 | HMK홀딩스그룹 회장
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /api/
 
 # 검색엔진과 AI 검색
 User-agent: OAI-SearchBot

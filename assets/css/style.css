@@ -320,3 +320,56 @@ a.card:hover{border-color:var(--accent);transform:translateY(-2px)}
   .rv{opacity:1;transform:none;transition:none}
   html{scroll-behavior:auto}
 }
+
+/* ============================================================
+   Forms — 파트너 등록 · 문의
+   ============================================================ */
+.hd__cta--on{background:var(--accent);border-color:var(--accent);color:#fff}
+.hd__cta--on:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+
+.fm{margin-top:30px;max-width:760px}
+.fm[hidden]{display:none}
+.fm__grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+@media(max-width:640px){.fm__grid{grid-template-columns:1fr}}
+.fm__f{display:flex;flex-direction:column;margin-bottom:18px}
+.fm__grid .fm__f{margin-bottom:0}
+.fm__grid+.fm__f{margin-top:18px}
+.fm__f label{font-size:14px;font-weight:600;color:var(--ink-2);margin-bottom:8px;display:flex;align-items:center;gap:7px}
+.fm__req{font-family:var(--mono);font-size:10px;letter-spacing:.08em;color:var(--accent-deep);
+  background:var(--accent-wash);border:1px solid #F3D3BC;padding:2px 6px}
+.fm__f input,.fm__f select,.fm__f textarea{
+  font-family:var(--body);font-size:15.5px;color:var(--ink);background:#fff;
+  border:1px solid var(--rule);padding:12px 14px;width:100%;transition:border-color .15s;
+  border-radius:0;-webkit-appearance:none;appearance:none}
+.fm__f select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236B7691' stroke-width='1.6' fill='none'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
+.fm__f textarea{resize:vertical;line-height:1.7;min-height:110px}
+.fm__f input:focus,.fm__f select:focus,.fm__f textarea:focus{outline:none;border-color:var(--accent)}
+.fm__f input::placeholder,.fm__f textarea::placeholder{color:var(--ink-4)}
+
+.fm__hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+.fm__agree{margin-top:26px;padding-top:22px;border-top:1px solid var(--rule-2)}
+.fm__chk{display:flex;align-items:flex-start;gap:10px;font-size:14.5px;color:var(--ink-2);
+  line-height:1.65;margin-bottom:12px;cursor:pointer}
+.fm__chk input{width:17px;height:17px;margin:2px 0 0;flex-shrink:0;accent-color:var(--accent)}
+.fm__chk b{font-weight:600;color:var(--ink)}
+.fm__more{background:none;border:0;padding:0 0 0 4px;font:inherit;font-size:13px;
+  color:var(--ink-3);text-decoration:underline;cursor:pointer}
+.fm__more:hover{color:var(--accent-deep)}
+.fm__note{background:var(--paper-2);border-left:2px solid var(--rule);padding:14px 16px;
+  font-size:13.5px;line-height:1.75;color:var(--ink-3);margin:4px 0 14px}
+
+.fm__act{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:28px}
+.fm__act .btn--fill{border:0;cursor:pointer;font-family:var(--body)}
+.fm__act .btn--fill:disabled{opacity:.5;cursor:default}
+.fm__msg{font-size:14px;color:var(--ink-3)}
+.fm__msg--err{color:#B3261E;font-weight:500}
+
+.fm__done{margin-top:30px;background:#fff;border:1px solid #F3D3BC;padding:clamp(26px,3.5vw,38px);max-width:760px}
+.fm__done[hidden]{display:none}
+.fm__done-mark{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:12px}
+.fm__done h3{font-family:var(--display);font-size:23px;font-weight:700;margin-bottom:12px}
+.fm__done p{font-size:15.5px;line-height:1.8;color:var(--ink-2);margin:0}
+.fm__done a{color:var(--accent-deep);font-weight:600;border-bottom:1px solid var(--rule)}
